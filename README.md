@@ -5,62 +5,75 @@
 <h1 align="center">👋 Olá! Bem-vindo ao meu GitHub.</h1>
 
 <p align="center">
-  Estudante de tecnologia e desenvolvimento de software, compartilhando projetos acadêmicos, experimentos e estudos em programação, dados e inteligência artificial.
+  Estudante de Análise e Desenvolvimento de Sistemas e de tecnologia, desenvolvendo projetos acadêmicos e experimentais em engenharia de software, inteligência artificial, dados, aplicações web e sistemas integrados.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bpoltosi/">LinkedIn</a> ·
-  <a href="https://github.com/bpoltosi">GitHub</a>
+  <a href="https://github.com/bpoltosi">GitHub</a> ·
+  <a href="https://bpoltosi.github.io/">Portfólio</a>
 </p>
 
-## Áreas de estudo
+## Áreas de interesse
 
-- Desenvolvimento de software e programação
-- Inteligência artificial e sistemas multiagentes
-- Dados, SQL e bancos de dados
-- Desenvolvimento web e aplicações
-- Swift, C, Java, Python e JavaScript
+- Engenharia de software, arquitetura e desenvolvimento full-stack
+- Inteligência artificial, agentes e automação de processos
+- Desenvolvimento web, APIs e aplicações
+- Dados, SQL e bancos de dados relacionais
+- Aplicações iOS, SwiftUI e integração com hardware/IoT
+- Programação e estruturas de dados com C, Java, Python, JavaScript e Swift
 
 ## Projetos em destaque
 
-| Repositório | Tema |
-|---|---|
-| [ProjetosC](https://github.com/bpoltosi/ProjetosC) | Exercícios em C e projeto de Bingo |
-| [ProjetosSwift](https://github.com/bpoltosi/ProjetosSwift) | Swift, SwiftUI e desafios HackaTruck |
-| [SportsCam](https://github.com/bpoltosi/SportsCam) | Plataforma modular de captura e replay esportivo |
-| [ufsm-mdt](https://github.com/bpoltosi/ufsm-mdt) | Ferramenta para documentos acadêmicos conforme a MDT/UFSM |
-| [SistemaReservas](https://github.com/bpoltosi/SistemaReservas) | Estudo de integração de sistemas de reservas esportivas |
-| [ia-factory](https://github.com/bpoltosi/ia-factory) | Arquitetura de uma fábrica de desenvolvimento com agentes |
-| [ProjetosBancoDeDados](https://github.com/bpoltosi/ProjetosBancoDeDados) | Modelagem e scripts SQL |
+Projetos independentes que representam diferentes frentes de estudo e desenvolvimento. Os estados abaixo distinguem implementações documentadas de iniciativas ainda em evolução.
 
-
-## Projetos em desenvolvimento
-
-> 🚧 **Status: em desenvolvimento (WIP) · projetos em aberto.** Estes projetos estão sendo avaliados, reorganizados e ampliados a partir de trabalhos acadêmicos e repositórios de estudo. A implementação, as funcionalidades e a documentação ainda podem mudar.
-
-| Projeto | Repositório de origem | Status |
+| Projeto | Repositório | Descrição e estado |
 |---|---|---|
-| Bingo em C | [ProjetosC / TrabalhoBingo](https://github.com/bpoltosi/ProjetosC/tree/main/TrabalhoBingo) | 🚧 Em desenvolvimento · Aberto |
-| Sistema de Controle de Estacionamento | [ProjetosJavaScript / SistemaControleEstacionamento](https://github.com/bpoltosi/ProjetosJavaScript/tree/main/SistemaControleEstacionamento) | 🚧 Em desenvolvimento · Aberto |
-| Aplicativo de Gestão de Trens | [ProjetosJavaScript / ArquivosAplicativoTrem](https://github.com/bpoltosi/ProjetosJavaScript/tree/main/ArquivosAplicativoTrem) | 🚧 Em desenvolvimento · Aberto |
-| Catálogo de Jogos de Tabuleiro | [ProjetosSwift / Desafio05](https://github.com/bpoltosi/ProjetosSwift/tree/main/hackatruck/presencial/semana02/Desafio05) | 🚧 Em desenvolvimento · Aberto |
-| Cardápio Digital | [ProjetosSwift / Desafio08](https://github.com/bpoltosi/ProjetosSwift/tree/main/hackatruck/presencial/semana02/Desafio08) | 🚧 Em desenvolvimento · Aberto |
-| Classificador de Imagens com Core ML | [ProjetosSwift / Desafio09](https://github.com/bpoltosi/ProjetosSwift/tree/main/hackatruck/presencial/semana02/Desafio09) | 🚧 Em desenvolvimento · Aberto |
-| StudyCast — leitura e análise de textos | [ProjetosSwift / Desafio10](https://github.com/bpoltosi/ProjetosSwift/tree/main/hackatruck/presencial/semana02/Desafio10) | 🚧 Em desenvolvimento · Aberto |
-| Gestão de Obras com Oracle SQL | [ProjetosBancoDeDados / Sistema-Gestao-Construcao-Civil-Oracle](https://github.com/bpoltosi/ProjetosBancoDeDados/tree/main/Sistema-Gestao-Construcao-Civil-Oracle) | 🚧 Em desenvolvimento · Aberto |
-| OpenBrew — monitoramento de preparo de café | [OpenBrew](https://github.com/bpoltosi/OpenBrew) | 🚧 Em desenvolvimento · Aberto |
+| **AI Software Factory** | [ia-factory](https://github.com/bpoltosi/ia-factory) | Fábrica de desenvolvimento com IA: pool e roteamento de provedores, fallback, orquestração, persistência e API. Fase 1 documentada como concluída; evolução contínua. |
+| **SportsCam** | [SportsCam](https://github.com/bpoltosi/SportsCam) | Plataforma modular para captura de vídeo esportivo, processamento de mídia e geração de clips/replays, com Engine TypeScript, API e runtime Python. Em desenvolvimento ativo; validação em hardware ainda pendente. |
+| **Live Slicer** | [LiveSlicer](https://github.com/bpoltosi/LiveSlicer) | Captura de vídeo com buffer pré-evento: aplicação C++/RTSP e protótipo Python para webcam, com exportação MP4/H.264 e testes automatizados. Pre-MVP implementado; validação física pendente. |
+| **Hub Acadêmico** | [HubAcademicoIOS](https://github.com/bpoltosi/HubAcademicoIOS) | Aplicativo iOS em SwiftUI para publicação e descoberta de projetos, trabalhos, provas e materiais acadêmicos do CTISM/UFSM. Desenvolvido no HackaTruck MakerSpace. |
+| **UFSM-MDT** | [ufsm-mdt](https://github.com/bpoltosi/ufsm-mdt) | Ferramenta open source para estruturar, validar e gerar documentos acadêmicos conforme diretrizes do manual MDT/UFSM. Núcleo Python, perfis, testes e interface web; em desenvolvimento. |
+| **BinGoat** | [BinGoat](https://github.com/bpoltosi/BinGoat) | Jogo de bingo com motor e backend HTTP em C, interface web JavaScript e CLI. O servidor C mantém o estado autoritativo; inclui testes e workflow de CI. |
+| **SuperTrunfIA** | [SuperTrunfIA](https://github.com/bpoltosi/SuperTrunfIA) | Jogo de Super Trunfo em C com cartas temáticas de modelos de IA, regras próprias, leitura de CSV e partida para dois jogadores. |
+| **FreelasFactory** | [FreelasFactory](https://github.com/bpoltosi/FreelasFactory) | Estrutura de uma fábrica de sites para negócios locais, com catálogo de nichos, playbooks e pipeline multiagente no Orca. Base documental e templates concluídos; piloto e automação seguem no roadmap. |
+| **Sistema de Reservas** | [SistemaReservas](https://github.com/bpoltosi/SistemaReservas) | Arquitetura de uma plataforma de reservas para complexos esportivos, planejada para integrar módulos de esportes, pagamentos e notificações. Estrutura e estratégia documentadas; integrações ainda por validar. |
 
-Os links apontam para os diretórios originais dentro dos repositórios de estudo. Os projetos ainda não possuem, necessariamente, repositórios independentes; a separação e a evolução serão feitas gradualmente.
+## Outros projetos e experimentos
 
-## Linguagens e ferramentas
+| Projeto | Repositório | Descrição |
+|---|---|---|
+| Sistema de Controle de Estacionamento | [ProjetosJavaScript](https://github.com/bpoltosi/ProjetosJavaScript/tree/main/SistemaControleEstacionamento) | Aplicação JavaScript/Node.js com regras de estacionamento, CLI, painel web, persistência local e testes. |
+| Gestão de Construção Civil | [ProjetosBancoDeDados](https://github.com/bpoltosi/ProjetosBancoDeDados/tree/main/Sistema-Gestao-Construcao-Civil-Oracle) | Projeto de banco de dados Oracle com modelagem, scripts DDL/DML e consultas SQL. |
+| OpenBrew | [OpenBrew](https://github.com/bpoltosi/OpenBrew) | Protótipos Arduino para monitoramento do preparo de café, leitura de peso e comunicação I2C. |
+| Vai Dar Onda no Sul | [vaiDarOndaNoSul](https://github.com/bpoltosi/vaiDarOndaNoSul) | Aplicação Python/Streamlit para explorar picos de surfe do RS e SC. Projeto experimental. |
+| Finance Agents | [agentesIA](https://github.com/bpoltosi/agentesIA) | Aplicação experimental em Python/Streamlit com agentes especializados para produção e organização de conteúdo financeiro. |
+| Criador de Planilha de Ações | [criadorPlanilhaAcoes](https://github.com/bpoltosi/criadorPlanilhaAcoes) | Script Python para coleta e organização de indicadores e integração com Google Sheets. |
+| Sistema de Conteúdo com IA | [sistema-conteudo-ia](https://github.com/bpoltosi/sistema-conteudo-ia) | Materiais e planejamento editorial para fluxos de conteúdo com apoio de IA. |
+
+## Estudos e prática de programação
+
+Repositórios que reúnem exercícios, conteúdos acadêmicos e experimentos por linguagem:
+
+- [Swift](https://github.com/bpoltosi/Swift) — exercícios e projetos HackaTruck com SwiftUI, APIs, mapas, IoT, Core ML, OCR e integração com IA.
+- [ProjetosJava](https://github.com/bpoltosi/ProjetosJava) — fundamentos de Java, orientação a objetos, coleções e APIs da biblioteca padrão.
+- [ProjetosPython](https://github.com/bpoltosi/ProjetosPython) — exercícios, atividades acadêmicas e experimentos com Python.
+- [ProjetosJavaScript](https://github.com/bpoltosi/ProjetosJavaScript) — fundamentos de JavaScript/Node.js, estruturas de dados e aplicações.
+- [ProjetosC](https://github.com/bpoltosi/ProjetosC) — algoritmos, ponteiros, matrizes, strings, structs e exercícios em C.
+- [ProgramacaoCompetitiva](https://github.com/bpoltosi/ProgramacaoCompetitiva) — prática de resolução de problemas e programação competitiva.
+- [ProjetosBancoDeDados](https://github.com/bpoltosi/ProjetosBancoDeDados) — SQL, Oracle Database, T-SQL e conceitos de bancos relacionais e NoSQL.
+
+## Tecnologias e ferramentas
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36" alt="C" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" height="36" alt="Swift" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="36" alt="Oracle" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36" alt="GitHub" />
 </p>

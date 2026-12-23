@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&fontSize=70&fontColor=FFFFFF&animation=scaleIn" width="100%" />
 </div>
 
-<h1 align="center">👋 Olá! Bem-vindo ao meu GitHub.</h1>
+<h1 align="center"> Olá! Bem-vindo ao meu GitHub.</h1>
 
 <p align="center">
   Estudante de tecnologia e desenvolvimento de software, compartilhando projetos acadêmicos, experimentos e estudos em programação, dados e inteligência artificial.
@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bpoltosi/">LinkedIn</a> ·
-  <a href="https://github.com/bpoltosi">GitHub</a>
 </p>
 
 ## Áreas de estudo

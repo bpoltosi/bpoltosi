@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bpoltosi/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/bpoltosi/">LinkedIn</a>
 </p>
 
 ## Áreas de estudo
